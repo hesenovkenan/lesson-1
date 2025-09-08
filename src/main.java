@@ -66,15 +66,48 @@ public class main {
             System.out.println(i);
 
           */
-        for (int k = 0; k <= 30; k++) {
-            if (k % 5 == 0) {
-                continue;
+    //    for (int k = 0; k <= 30; k++) {
+      //      if (k % 5 == 0) {
+        //        continue;
 
-            }
-            System.out.println(k);
+          //  }
+         //   System.out.println(k);
+
+
+     //   String[] rainbow = new String[4];
+       // rainbow[0] = "red";
+       // rainbow[1]="green";
+      //  rainbow[2]="blue";
+        //rainbow[3]="orange";
+       // for(String color:rainbow){
+        //    System.out.println(color);
+        //}
+
+   //  String[]colors=new String[]{"qara","yasil","sari","mavi","qirmizi"};
+   //  for(String color:colors){
+  //       System.out.println(color);
+
+
+int[]numbers ={10,20,30,40,50,60,70,80,90,100};
+
+
+
+
+
+
+
+
+
+
+
+
+
+     }
+
+
         }
-    }
-}
+
+
 
 
 
